@@ -1,0 +1,16 @@
+{
+  "name": "interview-tasks",
+  "version": "1.0.0",
+  "description": "Collection of interview tasks with solutions",
+  "scripts": {
+    "task": "ts-node"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
